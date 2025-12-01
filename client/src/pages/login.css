@@ -1,0 +1,103 @@
+/* Import Google Fonts */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: none;
+}
+
+.register-page {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+}
+
+.login-page {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    min-height: 100vh;
+}
+
+.login-container {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    padding: 32px 28px 28px 28px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.13);
+    width: 370px;
+    text-align: center;
+    color: #222;
+    transition: box-shadow 0.3s;
+}
+
+h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #4b3fa7;
+    margin-bottom: 8px;
+}
+
+.input-field input, .input-field .ant-input-password {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1.5px solid #bdbdbd;
+    border-radius: 6px;
+    outline: none;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.7);
+    color: #222;
+    margin-bottom: 2px;
+    transition: border 0.2s;
+}
+.input-field input:focus, .input-field .ant-input-password:focus-within {
+    border: 1.5px solid #764ba2;
+}
+
+.input-field input::placeholder, .input-field .ant-input-password input::placeholder {
+    color: #888;
+    opacity: 1;
+}
+
+.d-flex {
+    margin-top: 10px;
+}
+
+.d-flex a {
+    color: #4b3fa7;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s;
+    font-size: 15px;
+}
+
+.d-flex a:hover {
+    text-decoration: underline;
+    color: #764ba2;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #764ba2, #667eea);
+    transform: scale(1.05);
+}
